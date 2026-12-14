@@ -1,0 +1,98 @@
+/**
+ * English interface text (buttons, headings, labels).
+ * To add Indonesian later: copy this file to id.js, translate the values,
+ * and register it in src/i18n/index.jsx.
+ */
+const en = {
+  nav: {
+    home: 'Home',
+    about: 'About',
+    skills: 'Skills',
+    projects: 'Projects',
+    experience: 'Experience',
+    certificates: 'Certificates',
+    contact: 'Contact',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
+    skipToContent: 'Skip to content',
+  },
+  hero: {
+    exploreProjects: 'Explore My Projects',
+    photoPlaceholder: 'Profile photo',
+    photoHint: 'Add profile.jpg to replace',
+  },
+  common: {
+    downloadCv: 'Download CV',
+    cvUnavailable: 'CV coming soon',
+    notAvailable: 'Not available yet',
+    toBeAdded: 'To be added',
+    comingSoon: 'Coming soon',
+    close: 'Close',
+  },
+  about: {
+    eyebrow: 'About Me',
+    title: 'Turning raw data into meaningful insight',
+    educationLabel: 'Education',
+    concentrationLabel: 'Concentration',
+    statPlaceholder: 'To be updated',
+  },
+  skills: {
+    eyebrow: 'Skills',
+    title: 'Tools and techniques I work with',
+    description: 'Grouped by how I use them across the data lifecycle, from collecting and cleaning data to modeling and delivering it.',
+  },
+  projects: {
+    eyebrow: 'Projects',
+    title: 'Selected data projects',
+    description: 'Academic and personal projects across analytics, machine learning, data engineering, and research.',
+    filterLabel: 'Filter projects by category',
+    github: 'GitHub',
+    demo: 'Live Demo',
+    previewPlaceholder: 'Preview image coming soon',
+    empty: 'No projects in this category yet.',
+    techLabel: 'Technologies',
+  },
+  experience: {
+    eyebrow: 'Experience',
+    title: 'Education & organizational experience',
+    education: 'Education',
+    organizations: 'Organizational Experience',
+  },
+  certificates: {
+    eyebrow: 'Certificates',
+    title: 'Certifications',
+    description: 'Professional certifications and credentials.',
+    issuedBy: 'Issued by',
+    issued: 'Issued',
+    dateTba: 'Date to be added',
+    view: 'View Certificate',
+    imagePlaceholder: 'Certificate image coming soon',
+  },
+  contact: {
+    eyebrow: 'Contact',
+    title: "Let's work together",
+    description: 'Open to internships, entry-level roles, and collaborations in data analytics, data science, and data engineering.',
+    email: 'Email',
+    linkedin: 'LinkedIn',
+    github: 'GitHub',
+    formTitle: 'Send a message',
+    name: 'Name',
+    yourEmail: 'Your email',
+    message: 'Message',
+    send: 'Send Message',
+    sending: 'Sending…',
+    sentEndpoint: 'Thank you! Your message has been sent.',
+    sentMailto: 'Your email app has been opened with the message ready to send.',
+    error: 'Something went wrong. Please try again later.',
+    notConfigured: 'The contact form will be available once an email address or form service is set up.',
+    required: 'Please fill in this field.',
+    invalidEmail: 'Please enter a valid email address.',
+  },
+  footer: {
+    rights: 'All rights reserved.',
+    credit: 'Designed & Developed by',
+    backToTop: 'Back to top',
+  },
+};
+
+export default en;
